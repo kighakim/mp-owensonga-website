@@ -72,4 +72,8 @@ body { font-family: 'Montserrat', sans-serif; line-height: 1.6; color: #333; }
     .hero-flex, .about-flex { flex-direction: column-reverse; text-align: center; }
     .section-title.left { text-align: center; }
     .hero-image, .about-image { flex: none; width: 80%; margin: 0 auto; }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 86d21efc66581f0daf3f435c458ba5a9db7c29a7
