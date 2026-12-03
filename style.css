@@ -23,7 +23,27 @@ body { font-family: 'Montserrat', sans-serif; line-height: 1.6; color: #333; }
 .btn { background: #FFD700; color: #002244; padding: 12px 30px; text-decoration: none; font-weight: 700; border-radius: 5px; transition: 0.3s; }
 .btn:hover { background: #fff; }
 
-/* Event Highlight */
+/* Hero with Photo Layout */
+.hero-flex { display: flex; align-items: center; justify-content: space-between; gap: 40px; text-align: left; }
+.hero-content { flex: 1; }
+.hero-image { flex: 0 0 380px; }
+.hero-image img { width: 100%; border-radius: 15px; border: 5px solid #FFD700; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+
+/* About Section with Photo */
+.about-flex { display: flex; align-items: center; gap: 40px; }
+.about-text { flex: 1; }
+.about-text p { margin-bottom: 15px; }
+.about-image { flex: 0 0 350px; }
+.about-image img { width: 100%; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
+.section-title.left { text-align: left; }
+
+/* Photo Gallery */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px; }
+.gallery-item img { width: 100%; height: 350px; object-fit: cover; border-radius: 12px; transition: transform 0.3s; }
+.gallery-item img:hover { transform: scale(1.03); }
+.gallery-item p { text-align: center; margin-top: 10px; font-style: italic; color: #666; }
+
+/* Event Highlight Section */
 .event-highlight { background: #002244; color: #fff; text-align: center; }
 .event-highlight .section-title { color: #FFD700; }
 .event-subtitle { font-size: 1.3rem; margin-bottom: 40px; color: #ccc; }
@@ -32,7 +52,7 @@ body { font-family: 'Montserrat', sans-serif; line-height: 1.6; color: #333; }
 .detail-card h3 { color: #FFD700; margin-bottom: 10px; }
 .event-note { max-width: 800px; margin: 0 auto; font-style: italic; color: #ddd; }
 
-/* Grid & Cards */
+/* Grid & Cards (for Guests section) */
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
 .card { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-top: 4px solid #FFD700; }
 .card h3 { color: #002244; margin-bottom: 15px; }
@@ -41,35 +61,13 @@ body { font-family: 'Montserrat', sans-serif; line-height: 1.6; color: #333; }
 .footer { background: #111; color: #aaa; text-align: center; padding: 30px 0; }
 .footer p { margin: 5px 0; }
 
-/* Responsive */
+/* Responsive Design */
 @media (max-width: 768px) {
     .hero h1 { font-size: 2.2rem; }
-    .nav-links { display: none; } /* Simplify for mobile, can add hamburger menu later */
-    .event-details { flex-direction: column; align-items: center; }
-}
-/* Hero with Photo */
-.hero-flex { display: flex; align-items: center; justify-content: space-between; gap: 40px; text-align: left; }
-.hero-content { flex: 1; }
-.hero-image { flex: 0 0 380px; }
-.hero-image img { width: 100%; border-radius: 15px; border: 5px solid #FFD700; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
-
-/* About with Photo */
-.about-flex { display: flex; align-items: center; gap: 40px; }
-.about-text { flex: 1; }
-.about-text p { margin-bottom: 15px; }
-.about-image { flex: 0 0 350px; }
-.about-image img { width: 100%; border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.15); }
-.section-title.left { text-align: left; }
-
-/* Gallery */
-.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 30px; }
-.gallery-item img { width: 100%; height: 350px; object-fit: cover; border-radius: 12px; transition: transform 0.3s; }
-.gallery-item img:hover { transform: scale(1.03); }
-.gallery-item p { text-align: center; margin-top: 10px; font-style: italic; color: #666; }
-
-/* Responsive fix for mobile */
-@media (max-width: 768px) {
+    .nav-links { display: none; }
     .hero-flex, .about-flex { flex-direction: column-reverse; text-align: center; }
     .section-title.left { text-align: center; }
     .hero-image, .about-image { flex: none; width: 80%; margin: 0 auto; }
+    .event-details { flex-direction: column; align-items: center; }
+    .detail-card { width: 100%; max-width: 300px; }
 }
